@@ -17,6 +17,8 @@ Instead of holding a phone or tablet between their eyes and the book, **StorySig
 ## Repository Contents
 
 - [`devpost/design-brief.md`](devpost/design-brief.md) — Approved `plan-lens` design brief for CLAD.
+- [`devpost/specs/3d-scene-and-assets.md`](devpost/specs/3d-scene-and-assets.md) — Exact tabletop coordinates (cm), 3D object geometry/animations, additive-display colors, and Page 1 & Page 2 assets.
+- [`devpost/specs/interaction-and-leaf-tests.md`](devpost/specs/interaction-and-leaf-tests.md) — Runtime state machine, SIK/UI Kit wiring, sensory-safe rules, and LEAF test scenarios.
 - [`devpost/submission-copy.md`](devpost/submission-copy.md) — Devpost project description and under-3-minute demo video script.
 - Lens Studio SPECS project files (`.esproj`, `Assets/`, `Packages/`) — generated via Lens Studio **SPECS > Base Template** and built by **CLAD**.
 

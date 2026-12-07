@@ -59,10 +59,12 @@ Each one can be checked in Lens Studio's preview.
 
 ## Build notes for CLAD
 - Build for SPECS so it runs and can be demonstrated in Lens Studio's preview. No SPECS device is available.
+- Follow the detailed spatial coordinates, 3D model specs, additive-safe colors, SIK wiring, and LEAF test plan in `devpost/specs/3d-scene-and-assets.md` and `devpost/specs/interaction-and-leaf-tests.md`.
 - Use Spectacles Interaction Kit (SIK) and UI Kit for all interactions, so they work with the mouse in Interactive Preview and with LEAF.
 - Build any stand-in exactly as described above, and keep it obvious in the scene.
 - Use real-world scale in centimeters. Keep content inside the user's view during the main task.
 - The display is additive: black renders as transparent. Don't rely on black or very dark content to be seen; keep text light and readable from where the user stands.
+- Positive-only feedback: never show harsh buzzers or red X failure states; mismatches gently spring back.
 - Get the basic flow working first, then add detail.
 - Write LEAF scenarios for each done criterion, run them in preview, and report which pass. Say which criteria have no test.
 - Don't record, identify, or follow people.
