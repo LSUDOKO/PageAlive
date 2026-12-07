@@ -1,0 +1,25 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Node / Skill Pack
+node_modules/
+npm-debug.log*
+
+# Lens Studio generated caches / build artifacts
+Library/
+Temp/
+Logs/
+Build/
+Cache/
+*.user
+*.csproj
+*.sln
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
